@@ -1,0 +1,163 @@
+name,repository,category,description,status,last_commit,commits_past_year,docker,licence,checked
+99,https://github.com/ThePrimeagen/99,Coding assistants,ThePrimeagen's experimental AI agent plugin for Neovim,Dormant,2026-06-11,286,no,,2027-01-01
+agent-framework,https://github.com/microsoft/agent-framework,Developer libraries,Microsoft's framework for agents and multi-agent workflows in Python and .NET,Active,2026-12-31,3139,no,MIT,2027-01-01
+Agent-S,https://github.com/simular-ai/Agent-S,Computer and browser agents,Framework for agents that use a computer through its screen,Active,2026-12-31,526,no,Apache-2.0,2027-01-01
+agno,https://github.com/agno-agi/agno,Developer libraries,"Platform for building agents, teams of agents and workflows, with memory and knowledge stores",Active,2026-12-31,1804,no,Apache-2.0,2027-01-01
+AI Edge Gallery,https://github.com/google-ai-edge/gallery,Home and phone apps,Google's phone app for trying models that run on the phone,Active,2026-12-17,646,no,Apache-2.0,2027-01-01
+aider,https://github.com/Aider-AI/aider,Coding assistants,Pair programming with a model in your terminal,Dormant,2026-05-22,78,yes,Apache-2.0,2027-01-01
+anything-llm,https://github.com/Mintplex-Labs/anything-llm,Chat with your documents,"Desktop and Docker app for chatting with your documents, with agents and MCP support",Active,2026-12-31,1339,yes,MIT,2027-01-01
+autogen,https://github.com/microsoft/autogen,Developer libraries,"Microsoft's earlier framework for cooperating agents, since replaced by its Agent Framework",Archived,2026-11-12,6,no,Other,2027-01-01
+AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,Agents and workflows,Build and run agents from a visual interface. The platform code isn't under an open-source licence,Active,2026-12-31,4279,no,MIT,2027-01-01
+big-AGI,https://github.com/enricoros/big-AGI,Chat interfaces,Chat workspace with personas and side-by-side model comparison,Active,2026-12-26,2902,yes,MIT,2027-01-01
+BitNet,https://github.com/microsoft/BitNet,Model runners,Microsoft's inference code for 1-bit language models,Slowing,2026-07-27,31,no,MIT,2027-01-01
+browser-use,https://github.com/browser-use/browser-use,Computer and browser agents,Lets agents operate websites,Active,2026-12-26,3078,yes,MIT,2027-01-01
+BrowserSkill,https://github.com/Tencent/BrowserSkill,Computer and browser agents,Command line tool and extension that let an agent work in your own logged-in browser,Active,2026-12-29,1748,no,MIT,2027-01-01
+camel,https://github.com/camel-ai/camel,Developer libraries,Framework for building systems of cooperating agents,Active,2026-12-30,359,no,Apache-2.0,2027-01-01
+ChatBox,https://github.com/ChatBoxAI/ChatBox,Chat interfaces,Desktop chat client for local and hosted models,Active,2026-12-30,1401,no,GPL,2027-01-01
+ChatterUI,https://github.com/Vali-98/ChatterUI,Home and phone apps,Android chat app that runs models on the phone or connects to your own server,Active,2026-12-29,418,no,AGPL-3.0,2027-01-01
+ClaraVerse,https://github.com/badboysm890/ClaraVerse,Agents and workflows,"Local workspace with Ollama chat, tool calling, an agent builder, Stable Diffusion and n8n-style automation",Slowing,2026-08-03,78,yes,AGPL-3.0,2027-01-01
+claude-context,https://github.com/zilliztech/claude-context,Chat with your documents,Code search that gives coding agents context from your whole codebase,Slowing,2026-11-24,82,no,MIT,2027-01-01
+cline,https://github.com/cline/cline,Coding assistants,"Coding agent for your editor or terminal that can edit files, run commands and use a browser",Active,2026-12-16,3416,no,Apache-2.0,2027-01-01
+ComfyUI,https://github.com/comfyanonymous/ComfyUI,Image generation,"Node-based interface for image, video and audio generation models, run on your own GPU",Active,2026-12-31,2182,no,GPL,2027-01-01
+continue,https://github.com/continuedev/continue,Coding assistants,Editor extensions for building your own coding assistant. Discontinued after Cursor bought Continue in June 2026,Archived,2026-07-20,815,no,Apache-2.0,2027-01-01
+Coqui TTS,https://github.com/coqui-ai/TTS,Speech and voice,"Text-to-speech toolkit that covers many languages. Development has moved to a fork, idiap/coqui-ai-TTS",Dormant,2024-02-10,0,yes,GPL,2027-01-01
+crewAI,https://github.com/crewAIInc/crewAI,Developer libraries,Python framework that gives each agent a role and has them work together,Active,2026-12-31,1622,no,MIT,2027-01-01
+crush,https://github.com/charmbracelet/crush,Coding assistants,Coding agent for the terminal from Charm,Active,2027-01-01,3151,no,MIT,2027-01-01
+cua,https://github.com/trycua/cua,Computer and browser agents,Sandboxes and desktop control for agents that operate a computer,Active,2027-01-01,7571,no,MIT,2027-01-01
+distributed-llama,https://github.com/b4rtaz/distributed-llama,Model runners,Splits one language model across several home devices,Active,2026-12-26,34,no,MIT,2027-01-01
+dynamo,https://github.com/ai-dynamo/dynamo,Model runners,Spreads model serving across many machines in a data centre,Active,2027-01-01,6742,no,Apache-2.0,2027-01-01
+emdash,https://github.com/generalaction/emdash,Agents and workflows,Desktop app for running several coding agents at once,Active,2026-12-31,11876,no,Apache-2.0,2027-01-01
+executorch,https://github.com/pytorch/executorch,Developer libraries,Runs PyTorch models on phones and embedded devices,Active,2027-01-01,6002,no,BSD,2027-01-01
+exo,https://github.com/exo-explore/exo,Model runners,Pools the computers you already own into one cluster for running models,Slowing,2026-11-06,675,no,Apache-2.0,2027-01-01
+faster-whisper,https://github.com/SYSTRAN/faster-whisper,Speech and voice,Whisper transcription rebuilt on CTranslate2 for speed,Slowing,2026-12-21,19,yes,MIT,2027-01-01
+FastFlowLM,https://github.com/FastFlowLM/FastFlowLM,Model runners,Runs language models on AMD Ryzen AI NPUs,Active,2027-01-01,2759,yes,,2027-01-01
+firecrawl,https://github.com/firecrawl/firecrawl,Computer and browser agents,Turns websites into markdown or structured data for language models,Active,2026-12-31,2440,yes,AGPL-3.0,2027-01-01
+Fish Speech,https://github.com/fishaudio/fish-speech,Speech and voice,Text-to-speech and voice cloning models with a local web interface,Slowing,2026-10-30,50,yes,Other,2027-01-01
+flashinfer,https://github.com/flashinfer-ai/flashinfer,Developer libraries,GPU kernels for language model servers,Active,2026-12-31,5080,yes,Apache-2.0,2027-01-01
+Flowise,https://github.com/FlowiseAI/Flowise,Agents and workflows,Drag-and-drop builder for agents,Archived,2026-08-13,364,yes,Apache-2.0,2027-01-01
+Fooocus,https://github.com/lllyasviel/Fooocus,Image generation,Image generator that hides most of the settings so you can work from a prompt,Dormant,2025-09-02,0,yes,GPL,2027-01-01
+Forge,https://github.com/lllyasviel/stable-diffusion-webui-forge,Image generation,Fork of the AUTOMATIC1111 interface that uses less memory,Dormant,2025-06-26,0,no,AGPL-3.0,2027-01-01
+Frigate,https://github.com/blakeblackshear/frigate,Home and phone apps,"Records your security cameras and spots people, cars and animals on your own hardware",Active,2026-12-30,1731,yes,MIT,2027-01-01
+genkit,https://github.com/genkit-ai/genkit,Developer libraries,"Google's framework for adding AI features to JavaScript, Go and Python apps",Active,2026-12-28,1518,no,Apache-2.0,2027-01-01
+GoModel,https://github.com/ENTERPILOT/GoModel,Model runners,"Gateway in Go that puts many model providers behind one API, with cost tracking, budgets and caching",Active,2026-12-31,1624,yes,MIT,2027-01-01
+goose,https://github.com/block/goose,Coding assistants,Extensible agent that can run tasks as well as suggest code,Active,2026-12-31,3220,yes,Apache-2.0,2027-01-01
+gpt-researcher,https://github.com/assafelovic/gpt-researcher,Research and AI search,Agent that researches a topic on the web or in your files and writes a cited report,Active,2026-12-27,1156,yes,Apache-2.0,2027-01-01
+gpustack,https://github.com/gpustack/gpustack,Model runners,Deploys and manages models across a cluster of GPUs,Active,2027-01-01,2531,no,Apache-2.0,2027-01-01
+graphiti,https://github.com/getzep/graphiti,Developer libraries,Builds knowledge graphs that agents can update and query as facts change,Active,2027-01-01,479,yes,Apache-2.0,2027-01-01
+graphrag,https://github.com/microsoft/graphrag,Developer libraries,Microsoft research project that answers questions from documents using a knowledge graph. Mostly in maintenance mode,Active,2026-12-14,89,no,MIT,2027-01-01
+Handy,https://github.com/cjpais/Handy,Speech and voice,"Press a shortcut, speak, and your words appear in whatever app you are using",Active,2026-12-21,549,no,MIT,2027-01-01
+haystack,https://github.com/deepset-ai/haystack,Developer libraries,"Python framework for document search, question answering and chatbots",Active,2026-12-30,2592,yes,Apache-2.0,2027-01-01
+herdr,https://github.com/herdrdev/herdr,Coding assistants,"Terminal multiplexer that shows which of your coding agents are working, idle or blocked",Active,2026-12-05,1889,no,Apache-2.0,2027-01-01
+hermes-agent,https://github.com/nousresearch/hermes-agent,Agents and workflows,"Agent that saves skills from past tasks, with a terminal interface and links to Telegram, Discord, Slack and email",Active,2027-01-01,103062,yes,MIT,2027-01-01
+Home Assistant,https://github.com/home-assistant/core,Home and phone apps,"Runs your smart home from a box in your house, with voice control you can keep local",Active,2027-01-01,27505,yes,Apache-2.0,2027-01-01
+Hugging Face Chat UI,https://github.com/huggingface/chat-ui,Chat interfaces,"The code behind HuggingChat, for any OpenAI-compatible server",Active,2026-12-26,594,yes,Apache-2.0,2027-01-01
+humanlayer,https://github.com/humanlayer/humanlayer,Coding assistants,"Shared workspace for running and steering coding agents. The hosted version has closed, so you have to run it yourself",Active,2026-12-29,145,yes,Apache-2.0,2027-01-01
+ik_llama.cpp,https://github.com/ikawrakow/ik_llama.cpp,Model runners,Fork of llama.cpp with extra quantisation types and speed work,Active,2026-12-31,1536,yes,MIT,2027-01-01
+Immich,https://github.com/immich-app/immich,Home and phone apps,"Photo and video backup from your phone, with search by person, place or what is in the picture",Active,2026-12-26,3169,yes,AGPL-3.0,2027-01-01
+InvokeAI,https://github.com/invoke-ai/InvokeAI,Image generation,Image and video generation studio with a layered canvas and node workflows,Active,2027-01-01,5337,yes,Apache-2.0,2027-01-01
+jan,https://github.com/menloresearch/jan,Chat interfaces,Desktop chat app that works offline,Slowing,2026-11-18,2717,no,Apache-2.0,2027-01-01
+Karakeep,https://github.com/karakeep-app/karakeep,Home and phone apps,"Saves links, notes and images, and can tag them with a local model",Active,2026-12-30,1136,yes,AGPL-3.0,2027-01-01
+Khoj,https://github.com/khoj-ai/khoj,Chat with your documents,Assistant that answers from your documents or the web and can run scheduled tasks. Now in maintenance mode,Active,2026-12-19,139,yes,AGPL-3.0,2027-01-01
+kilocode,https://github.com/Kilo-Org/kilocode,Coding assistants,Coding agent for your editor or terminal,Active,2026-12-31,28456,no,MIT,2027-01-01
+kimi-code,https://github.com/moonshotai/kimi-code,Coding assistants,Moonshot AI's coding agent for the terminal,Active,2027-01-01,3610,no,MIT,2027-01-01
+koboldcpp,https://github.com/LostRuins/koboldcpp,Model runners,Runs GGUF models with the KoboldAI interface,Active,2026-12-23,7760,no,AGPL-3.0,2027-01-01
+Kokoro FastAPI,https://github.com/remsky/Kokoro-FastAPI,Speech and voice,"API server for the Kokoro text-to-speech model, packaged for Docker",Active,2026-12-31,322,yes,Apache-2.0,2027-01-01
+krasis,https://github.com/brontoguana/krasis,Model runners,Runs models that are too big for your VRAM by splitting the work between GPU and CPU,Slowing,2026-11-08,827,no,Other,2027-01-01
+langchain,https://github.com/langchain-ai/langchain,Developer libraries,Framework for building apps and agents on top of language models,Active,2026-12-31,2439,no,MIT,2027-01-01
+langflow,https://github.com/langflow-ai/langflow,Agents and workflows,Visual builder for agents and workflows,Active,2026-12-28,3102,yes,MIT,2027-01-01
+lemonade,https://github.com/lemonade-sdk/lemonade,Model runners,Local model server that can use your GPU or NPU,Active,2026-12-31,1538,yes,Apache-2.0,2027-01-01
+LibreChat,https://github.com/LibreChat-AI/LibreChat,Chat interfaces,"ChatGPT-style chat app with many model providers, user accounts and message search",Active,2026-12-29,6135,yes,MIT,2027-01-01
+LightRAG,https://github.com/HKUDS/LightRAG,Chat with your documents,Answers questions from your documents using a knowledge graph,Active,2026-12-25,8534,yes,MIT,2027-01-01
+LiteRT,https://github.com/google-ai-edge/litert,Developer libraries,Google's runtime for machine learning models on phones and edge devices,Active,2026-12-31,5313,no,Apache-2.0,2027-01-01
+LiteRT-LM,https://github.com/google-ai-edge/LiteRT-LM,Developer libraries,Google's framework for running language models on phones and other edge devices,Active,2026-12-31,2766,no,Apache-2.0,2027-01-01
+llama.cpp,https://github.com/ggml-org/llama.cpp,Model runners,Language model inference in C/C++,Active,2027-01-01,6281,no,MIT,2027-01-01
+llama_index,https://github.com/run-llama/llama_index,Developer libraries,Framework for feeding your documents to language models and agents,Active,2026-12-21,683,no,MIT,2027-01-01
+llamafile,https://github.com/mozilla-ai/llamafile,Model runners,Packs a model and everything it needs into a single executable file,Active,2026-12-30,101,no,Apache-2.0,2027-01-01
+LLM Harbor,https://github.com/av/harbor,Model runners,"Command line tool that runs model servers, chat interfaces and related services in containers",Active,2026-12-21,1310,yes,Apache-2.0,2027-01-01
+llm-scaler,https://github.com/intel/llm-scaler,Model runners,"Runs language, image and video models on Intel Arc Pro GPUs",Active,2026-12-22,307,no,Apache-2.0,2027-01-01
+LLMKube,https://github.com/defilantech/LLMKube,Model runners,"Kubernetes operator for running llama.cpp, vLLM and other inference engines",Active,2026-12-31,1484,yes,Apache-2.0,2027-01-01
+LobeHub,https://github.com/lobehub/lobehub,Chat interfaces,"Chat app where you build agents, group them into teams and connect them to tools",Active,2027-01-01,10830,yes,Apache-2.0,2027-01-01
+local-deep-research,https://github.com/LearningCircuit/local-deep-research,Research and AI search,Research assistant that searches in several rounds before it answers,Active,2027-01-01,6353,yes,MIT,2027-01-01
+local-deep-researcher,https://github.com/langchain-ai/local-deep-researcher,Research and AI search,Web research and report writing with a local model,Archived,2026-10-15,1,yes,MIT,2027-01-01
+LocalAI,https://github.com/mudler/LocalAI,Model runners,Local server that stands in for the OpenAI API,Active,2027-01-01,8120,yes,MIT,2027-01-01
+maestro,https://github.com/murtaza-nasir/maestro,Research and AI search,"Plans research and writes reports with citations, drawing on your own document library",Dormant,2026-04-16,1,yes,AGPL-3.0,2027-01-01
+magnitude,https://github.com/magnitudedev/magnitude,Model runners,"Inference engine that splits a model across GPU, RAM and SSD",Active,2026-12-30,4843,no,Apache-2.0,2027-01-01
+Meetily,https://github.com/Zackriya-Solutions/meetily,Speech and voice,"Desktop app that records meetings, transcribes them and writes a summary",Active,2026-12-25,322,no,MIT,2027-01-01
+mindshub,https://github.com/mindsdb/mindshub,Agents and workflows,"Workspace where agents on open models do research, analysis and software development",Slowing,2026-10-23,542,yes,MIT,2027-01-01
+mini-sglang,https://github.com/sgl-project/mini-sglang,Model runners,Cut-down version of SGLang for serving language models,Dormant,2026-05-17,46,yes,MIT,2027-01-01
+mini-swe-agent,https://github.com/SWE-agent/mini-swe-agent,Coding assistants,Coding agent in about 100 lines that works on GitHub issues or helps at the command line,Active,2026-12-18,312,no,MIT,2027-01-01
+mistral.rs,https://github.com/EricLBuehler/mistral.rs,Model runners,Language model inference engine written in Rust,Active,2026-12-03,435,yes,MIT,2027-01-01
+mlx-lm,https://github.com/ml-explore/mlx-lm,Model runners,Generate text and fine-tune language models on Apple silicon with MLX,Active,2026-12-16,330,no,MIT,2027-01-01
+mlx-vlm,https://github.com/Blaizzy/mlx-vlm,Model runners,Run and fine-tune vision language models on a Mac with MLX,Active,2026-12-28,2002,no,MIT,2027-01-01
+Morphic,https://github.com/miurla/morphic,Research and AI search,AI search that writes an answer and links its sources,Active,2026-12-31,342,yes,Apache-2.0,2027-01-01
+Nano-vLLM,https://github.com/GeeeekExplorer/nano-vllm,Model runners,Small version of vLLM written from scratch,Dormant,2026-04-26,17,no,MIT,2027-01-01
+nanobrowser,https://github.com/nanobrowser/nanobrowser,Computer and browser agents,Chrome extension that lets an agent do tasks in your browser,Active,2026-12-29,37,no,Apache-2.0,2027-01-01
+NeMo-Agent-Toolkit,https://github.com/NVIDIA/NeMo-Agent-Toolkit,Developer libraries,NVIDIA library for connecting and tuning groups of agents. NVIDIA has ended support for it,Archived,2026-12-08,912,yes,Apache-2.0,2027-01-01
+NemoClaw,https://github.com/NVIDIA/NemoClaw,Agents and workflows,Sets up agents such as OpenClaw inside NVIDIA's OpenShell sandbox,Active,2026-12-31,1667,no,Apache-2.0,2027-01-01
+Off Grid,https://github.com/alichherawalla/off-grid-mobile-ai,Home and phone apps,"iPhone and Android app for offline chat, or for connecting to a model server at home",Active,2026-12-31,8631,no,MIT,2027-01-01
+ollama,https://github.com/ollama/ollama,Model runners,Download and run language models from the command line,Active,2026-12-31,1415,yes,MIT,2027-01-01
+omlx,https://github.com/jundot/omlx,Model runners,"Model server for Apple silicon with continuous batching and SSD caching, run from the macOS menu bar",Active,2026-12-31,4736,no,Apache-2.0,2027-01-01
+OmniParser,https://github.com/microsoft/OmniParser,Computer and browser agents,Microsoft tool that turns screenshots into a list of on-screen elements for agents to use,Slowing,2026-11-24,5,no,Other,2027-01-01
+Onyx,https://github.com/onyx-dot-app/onyx,Chat with your documents,Chat and search across your company's documents and apps,Active,2027-01-01,7964,no,MIT,2027-01-01
+Open WebUI,https://github.com/open-webui/open-webui,Chat interfaces,Browser chat interface for Ollama and OpenAI-compatible servers,Active,2026-12-18,7726,yes,BSD,2027-01-01
+open-notebook,https://github.com/lfnovo/open-notebook,Research and AI search,Open-source take on NotebookLM,Active,2026-12-29,840,yes,MIT,2027-01-01
+openai-agents-python,https://github.com/openai/openai-agents-python,Developer libraries,OpenAI's Python library for multi-agent workflows,Active,2027-01-01,2222,no,MIT,2027-01-01
+openchamber,https://github.com/openchamber/openchamber,Coding assistants,"Desktop, web and phone interface for the OpenCode agent",Active,2026-12-31,10298,yes,MIT,2027-01-01
+opencode,https://github.com/sst/opencode,Coding assistants,"Coding agent for the terminal, desktop and code editors",Active,2027-01-01,26396,no,MIT,2027-01-01
+OpenHands,https://github.com/All-Hands-AI/OpenHands,Coding assistants,"Self-hosted control centre for OpenHands, Claude Code, Codex and other coding agents",Active,2026-12-31,3871,yes,MIT,2027-01-01
+openinterpreter,https://github.com/openinterpreter/openinterpreter,Coding assistants,Coding agent tuned for cheaper open models such as Kimi K3.1 and GLM 5.3,Active,2026-12-14,13192,no,Apache-2.0,2027-01-01
+OpenRoom,https://github.com/MiniMax-AI/OpenRoom,Computer and browser agents,"Desktop in the browser where an agent operates the apps, from MiniMax",Dormant,2026-03-29,41,no,MIT,2027-01-01
+openwork,https://github.com/different-ai/openwork,Computer and browser agents,"Alternative to Claude Cowork, built on OpenCode",Active,2026-12-31,8186,no,MIT,2027-01-01
+orca,https://github.com/stablyai/orca,Coding assistants,"Desktop app that runs several coding agents at once, each in its own Git worktree",Active,2027-01-01,47699,no,MIT,2027-01-01
+Page Assist,https://github.com/n4ze3m/page-assist,Chat interfaces,Browser extension that puts your local model in a sidebar,Active,2026-12-30,332,no,MIT,2027-01-01
+paperclip,https://github.com/paperclipai/paperclip,Agents and workflows,"Dashboard for running a team of agents, with org charts, tickets, budgets and audit logs",Active,2026-12-31,11694,yes,MIT,2027-01-01
+Paperless-AI,https://github.com/clusterzx/paperless-ai,Chat with your documents,Adds automatic tagging and document chat to a Paperless-ngx archive,Active,2026-12-31,421,yes,MIT,2027-01-01
+Paperless-ngx,https://github.com/paperless-ngx/paperless-ngx,Home and phone apps,Turns scanned letters and bills into a searchable archive,Active,2027-01-01,1964,yes,GPL,2027-01-01
+Paradev,https://github.com/ParadevAI/Paradev,Agents and workflows,"Mac app that runs several coding agents side by side, each in its own Git worktree. Linux support is experimental",Active,2026-12-31,6350,yes,MIT,2027-01-01
+pathway,https://github.com/pathwaycom/pathway,Developer libraries,"Python framework for live data pipelines, including ones that feed language models",Active,2026-12-31,755,no,Other,2027-01-01
+PhotoPrism,https://github.com/photoprism/photoprism,Home and phone apps,Photo library that tags and sorts your pictures so you can search them,Active,2026-12-31,4123,yes,AGPL-3.0,2027-01-01
+pi,https://github.com/earendil-works/pi,Agents and workflows,"Agent toolkit with a coding command line, one API for many models, and terminal and web interface libraries",Active,2027-01-01,14752,no,MIT,2027-01-01
+Piper,https://github.com/OHF-Voice/piper1-gpl,Speech and voice,"Small text-to-speech engine, also used for voices in Home Assistant",Active,2026-12-28,477,yes,GPL,2027-01-01
+pipeshub-ai,https://github.com/pipeshub-ai/pipeshub-ai,Chat with your documents,Search across 30+ work sources with cited answers that respect file permissions,Active,2026-12-31,8937,yes,Apache-2.0,2027-01-01
+plano,https://github.com/katanemo/plano,Agents and workflows,"Proxy server for agent apps that handles model routing, logging and guardrails",Active,2026-12-12,230,yes,Apache-2.0,2027-01-01
+playwright,https://github.com/microsoft/playwright,Developer libraries,Browser testing and automation framework from Microsoft,Active,2026-12-31,3067,no,Apache-2.0,2027-01-01
+PocketPal AI,https://github.com/a-ghorbani/pocketpal-ai,Home and phone apps,iPhone and Android app that runs small models on the phone itself,Active,2026-12-30,943,no,MIT,2027-01-01
+PrivateGPT,https://github.com/zylon-ai/private-gpt,Chat with your documents,Ask questions about your documents without them leaving your machine,Active,2026-12-14,164,yes,Apache-2.0,2027-01-01
+ProxyAI,https://github.com/carlrobertoh/ProxyAI,Coding assistants,Coding assistant for JetBrains editors,Dormant,2026-05-28,146,no,Apache-2.0,2027-01-01
+puppeteer,https://github.com/puppeteer/puppeteer,Developer libraries,A JavaScript API for Chrome and Firefox,Active,2026-12-31,1022,yes,Apache-2.0,2027-01-01
+pydantic-ai,https://github.com/pydantic/pydantic-ai,Developer libraries,Python agent framework from the makers of Pydantic,Active,2026-12-31,6894,no,MIT,2027-01-01
+qwen-code,https://github.com/QwenLM/qwen-code,Coding assistants,Coding agent for the terminal from the Qwen team,Active,2027-01-01,13642,yes,Apache-2.0,2027-01-01
+ragbits,https://github.com/deepsense-ai/ragbits,Developer libraries,Python building blocks for generative AI apps,Active,2026-12-28,103,no,MIT,2027-01-01
+RAGFlow,https://github.com/infiniflow/ragflow,Chat with your documents,"Chat with large document collections, including complex layouts",Active,2027-01-01,7452,yes,Apache-2.0,2027-01-01
+RD-Agent,https://github.com/microsoft/RD-Agent,Research and AI search,Microsoft agent that automates parts of research and development work,Slowing,2026-09-23,35,no,MIT,2027-01-01
+Roo-Code,https://github.com/RooCodeInc/Roo-Code,Coding assistants,Editor extension with separate agent modes for different coding jobs. The team stopped work on it in May 2026,Archived,2026-05-15,544,no,Apache-2.0,2027-01-01
+self-operating-computer,https://github.com/OthersideAI/self-operating-computer,Computer and browser agents,Lets vision models operate a computer,Slowing,2026-12-21,3,no,MIT,2027-01-01
+serviette,https://github.com/pathwaycom/serviette,Chat with your documents,Document question server that stays in sync with your files and works with 8 vector databases. Needs a free Pathway licence key,Slowing,2026-11-10,17,no,MIT,2027-01-01
+sglang,https://github.com/sgl-project/sglang,Model runners,Server for language and vision models,Active,2027-01-01,18402,yes,Apache-2.0,2027-01-01
+SillyTavern,https://github.com/SillyTavern/SillyTavern,Chat interfaces,"Chat front end with a lot of settings, popular for role-play and character chats",Active,2026-12-28,712,yes,AGPL-3.0,2027-01-01
+sim,https://github.com/simstudioai/sim,Agents and workflows,Visual builder for agent workflows,Active,2027-01-01,7851,yes,Apache-2.0,2027-01-01
+sonar,https://github.com/dphnAI/sonar,Model runners,"Inference engine for large deployments, based on vLLM",Active,2026-12-26,4375,yes,AGPL-3.0,2027-01-01
+Speaches,https://github.com/speaches-ai/speaches,Speech and voice,OpenAI-compatible server for speech-to-text and text-to-speech models,Dormant,2026-04-17,33,yes,MIT,2027-01-01
+Stable Diffusion web UI,https://github.com/AUTOMATIC1111/stable-diffusion-webui,Image generation,"Long-running browser interface for Stable Diffusion, with a large range of extensions",Dormant,2024-07-27,0,no,AGPL-3.0,2027-01-01
+stable-diffusion.cpp,https://github.com/leejet/stable-diffusion.cpp,Image generation,"Stable Diffusion and Flux inference in plain C/C++, no Python needed",Active,2026-12-27,899,yes,MIT,2027-01-01
+stagehand,https://github.com/browserbase/stagehand,Developer libraries,Browser automation framework you can direct in plain English,Active,2026-12-24,838,no,MIT,2027-01-01
+Strata,https://github.com/Niko1221/Strata,Model runners,Runs the large Qwen3.8-Flash-Next model on a home PC with one NVIDIA GPU,Active,2026-12-31,14036,no,MIT,2027-01-01
+SuperAGI,https://github.com/TransformerOptimus/SuperAGI,Agents and workflows,Framework for building and running autonomous agents,Dormant,2025-01-22,0,yes,MIT,2027-01-01
+SurfSense,https://github.com/MODSetter/SurfSense,Research and AI search,"Ask questions across your files, web pages and notes. An alternative to NotebookLM",Slowing,2026-11-23,10443,yes,Apache-2.0,2027-01-01
+SwarmUI,https://github.com/mcmonkeyprojects/SwarmUI,Image generation,Simpler interface for image and video generation that runs ComfyUI underneath,Active,2026-12-29,848,no,MIT,2027-01-01
+t3code,https://github.com/pingdotgg/t3code,Agents and workflows,Control coding agents such as Claude Code and Codex from a computer or phone,Active,2027-01-01,25415,no,MIT,2027-01-01
+tabby,https://github.com/TabbyML/tabby,Coding assistants,Code completion server you can use in place of GitHub Copilot,Archived,2026-06-30,9,yes,Apache-2.0,2027-01-01
+TensorRT-LLM,https://github.com/NVIDIA/TensorRT-LLM,Model runners,NVIDIA's Python library for running language models faster on its GPUs,Active,2027-01-01,8591,yes,Apache-2.0,2027-01-01
+TextGen,https://github.com/oobabooga/textgen,Chat interfaces,"Desktop app for local models with vision, tool calling and an OpenAI-compatible API",Slowing,2026-08-17,591,yes,AGPL-3.0,2027-01-01
+tokenspeed,https://github.com/lightseekorg/tokenspeed,Model runners,Inference engine aimed at agent workloads,Active,2027-01-01,4131,yes,MIT,2027-01-01
+txtai,https://github.com/neuml/txtai,Developer libraries,Python framework for semantic search and language model workflows,Active,2026-12-31,905,yes,Apache-2.0,2027-01-01
+unsloth,https://github.com/unslothai/unsloth,Model runners,Fine-tune and run language and diffusion models on your own machine,Active,2026-12-31,21317,yes,AGPL-3.0 and Apache-2.0,2027-01-01
+Vane (formerly Perplexica),https://github.com/ItzCrazyKns/Vane,Research and AI search,"Searches the web and answers with sources, as an alternative to Perplexity",Active,2026-12-02,49,yes,MIT,2027-01-01
+vanna,https://github.com/vanna-ai/vanna,Chat with your documents,Python library that turns questions into SQL,Archived,2026-02-02,5,no,MIT,2027-01-01
+Vibe,https://github.com/thewh1teagle/vibe,Speech and voice,Desktop app that transcribes audio and video files,Active,2026-12-02,583,no,MIT,2027-01-01
+vllm,https://github.com/vllm-project/vllm,Model runners,Model server built for high throughput and careful memory use,Active,2027-01-01,16310,yes,Apache-2.0,2027-01-01
+vllm-gfx906,https://github.com/nlzy/vllm-gfx906,Model runners,"vLLM build for older AMD cards such as the Radeon VII, MI50 and MI60",Archived,2026-02-20,1,yes,Apache-2.0,2027-01-01
+void,https://github.com/voideditor/void,Coding assistants,"Code editor with agents and checkpoints, built as an alternative to Cursor",Active,2027-01-01,1637,no,MIT,2027-01-01
+whisper.cpp,https://github.com/ggml-org/whisper.cpp,Speech and voice,Speech-to-text with OpenAI's Whisper models in C/C++,Active,2026-12-11,2422,no,MIT,2027-01-01
+WhisperX,https://github.com/m-bain/whisperX,Speech and voice,Whisper transcription with word-level timestamps and speaker labels,Active,2026-12-24,70,no,BSD-2-Clause,2027-01-01
+zed,https://github.com/zed-industries/zed,Coding assistants,Code editor with shared editing and built-in AI,Active,2026-12-29,7470,yes,Apache-2.0 and GPL,2027-01-01
