@@ -1,0 +1,30 @@
+name: Update the list
+on:
+  push:
+    paths: ['.github/workflows/update.yml']
+  schedule:
+    - cron: '41 22 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the latest list
+        run: |
+          curl -fsSL https://hostyourownai.com/list/README.md -o new.md
+          curl -fsSL https://hostyourownai.com/list/tools.csv -o new.csv
+          head -1 new.md | grep -q '^# Self-hosted AI tools'
+          head -1 new.csv | grep -q '^name,repository'
+          mv new.md README.md
+          mv new.csv tools.csv
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md tools.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Update the list"
+          git push
